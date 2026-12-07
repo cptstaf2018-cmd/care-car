@@ -1,10 +1,13 @@
 import os
 from contextlib import asynccontextmanager
 from fastapi import FastAPI
+from fastapi.responses import JSONResponse
+from sqlalchemy import text
 from fastapi.middleware.cors import CORSMiddleware
 from fastapi.staticfiles import StaticFiles
 from app.api import auth, tenants, cars, services, invoices, inventory, debts, reports, settings, vision, platform, camera_ws, webhook, mobile_camera, users
 from app.core.config import settings as app_settings
+from app.core.database import engine
 from app.services.scheduler_service import start_scheduler
 
 
@@ -26,6 +29,17 @@ app.add_middleware(
     allow_methods=["*"],
     allow_headers=["*"],
 )
+
+
+@app.get("/health", include_in_schema=False)
+def health():
+    """Public liveness check for uptime monitoring and the company HQ: app and DB up, nothing else."""
+    try:
+        with engine.connect() as conn:
+            conn.execute(text("SELECT 1"))
+        return {"ok": True, "db": "up"}
+    except Exception:
+        return JSONResponse({"ok": False, "db": "down"}, status_code=503)
 
 
 routers = [auth.router, tenants.router, cars.router, services.router,
