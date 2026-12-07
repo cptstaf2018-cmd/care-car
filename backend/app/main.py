@@ -5,7 +5,7 @@ from fastapi.responses import JSONResponse
 from sqlalchemy import text
 from fastapi.middleware.cors import CORSMiddleware
 from fastapi.staticfiles import StaticFiles
-from app.api import auth, tenants, cars, services, invoices, inventory, debts, reports, settings, vision, platform, camera_ws, webhook, mobile_camera, users
+from app.api import auth, tenants, cars, services, invoices, inventory, debts, reports, settings, vision, platform, camera_ws, webhook, mobile_camera, users, company
 from app.core.config import settings as app_settings
 from app.core.database import engine
 from app.services.scheduler_service import start_scheduler
@@ -44,7 +44,8 @@ def health():
 
 routers = [auth.router, tenants.router, cars.router, services.router,
            invoices.router, inventory.router, debts.router, reports.router,
-           settings.router, vision.router, platform.router, webhook.router, users.router]
+           settings.router, vision.router, platform.router, webhook.router, users.router,
+           company.router]
 if app_settings.CAMERA_ENABLED:
     routers += [mobile_camera.router, camera_ws.router]
 for router in routers:
