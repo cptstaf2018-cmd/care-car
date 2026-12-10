@@ -114,7 +114,7 @@ export function PricingSection() {
     <section id="pricing" className="bg-white px-4 py-20 text-petrol-deep">
       <div className="mx-auto max-w-6xl">
         <h2 className="max-w-[20ch] text-3xl font-bold leading-snug sm:text-4xl">أسعار واضحة بالدينار</h2>
-        <p className="mt-3 max-w-xl text-mint-ink sm:text-lg">{TRIAL_DAYS} يوم مجاناً بكل الميزات. بعدها تختار الخطة، وتلغي بأي وقت.</p>
+        <p className="mt-3 max-w-xl text-mint-ink sm:text-lg">{TRIAL_DAYS} أيام مجاناً بكل الميزات. بعدها تختار الخطة، وتلغي بأي وقت.</p>
 
         <div className="mt-8 rounded-3xl bg-petrol p-6 text-mint">
           <div className="flex flex-wrap items-center justify-between gap-3">
@@ -193,7 +193,7 @@ export function FinalCta() {
       <div className="mt-8 flex flex-wrap items-center justify-center gap-8">
         <div className="flex flex-col items-center gap-1">
           <StartButton size="lg" />
-          <span className="text-sm text-gauge-light">اضغط وابدأ {TRIAL_DAYS} يوم مجاناً</span>
+          <span className="text-sm text-gauge-light">اضغط وابدأ {TRIAL_DAYS} أيام مجاناً</span>
         </div>
         <a href={whatsappLink('مرحبا، أريد أفتح حساب لمركزي بكير كار')} target="_blank" rel="noopener noreferrer"
           className="inline-flex items-center gap-2 rounded-full border border-petrol-soft px-7 py-4 font-bold hover:bg-petrol-deep focus-visible:outline-none focus-visible:ring-4 focus-visible:ring-oil/50">

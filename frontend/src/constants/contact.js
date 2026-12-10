@@ -3,7 +3,7 @@ export const SUPPORT_WHATSAPP_URL = 'https://wa.me/9647806688044'
 
 export const whatsappLink = (text) => `${SUPPORT_WHATSAPP_URL}?text=${encodeURIComponent(text)}`
 
-export const TRIAL_DAYS = 14
+export const TRIAL_DAYS = 3
 
 // Public OAuth client ID (not a secret); override per environment with VITE_GOOGLE_CLIENT_ID.
 export const GOOGLE_CLIENT_ID =

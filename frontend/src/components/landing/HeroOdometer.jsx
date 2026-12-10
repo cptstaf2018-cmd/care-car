@@ -97,7 +97,7 @@ export default function HeroOdometer() {
               <span className="pb-1 text-gauge">KM</span>
             </div>
 
-            <button type="button" onClick={start} disabled={running} aria-label={`START: ابدأ ${TRIAL_DAYS} يوم مجاناً`} className="group flex flex-col items-center gap-2 focus-visible:outline-none">
+            <button type="button" onClick={start} disabled={running} aria-label={`START: ابدأ ${TRIAL_DAYS} أيام مجاناً`} className="group flex flex-col items-center gap-2 focus-visible:outline-none">
               <span className="relative grid h-28 w-28 place-items-center rounded-full p-[5px] shadow-[0_14px_28px_-10px_rgba(0,0,0,0.9)] group-focus-visible:ring-4 group-focus-visible:ring-oil/60">
                 <span aria-hidden="true" className="absolute inset-0 rounded-full" style={{ background: 'conic-gradient(from 210deg, #9aa7a6, #3d4f50, #d3dddc, #2a3b3c, #9aa7a6)' }} />
                 <span aria-hidden="true" className={`${running ? '' : 'start-ring-idle'} absolute inset-[5px] rounded-full bg-[radial-gradient(circle_at_50%_30%,#134549,#061819)] shadow-[0_0_0_2px_#ff3b2f] transition-transform group-active:scale-95`} />
@@ -106,7 +106,7 @@ export default function HeroOdometer() {
               <span className="text-sm font-bold tracking-[0.35em] text-oil">ENGINE START</span>
             </button>
 
-            <p className="text-sm text-gauge-light" dir="rtl">{running ? 'جاري التشغيل...' : `اضغط وابدأ ${TRIAL_DAYS} يوم مجاناً`}</p>
+            <p className="text-sm text-gauge-light" dir="rtl">{running ? 'جاري التشغيل...' : `اضغط وابدأ ${TRIAL_DAYS} أيام مجاناً`}</p>
             <a
               href={whatsappLink('مرحبا، أريد أعرف أكثر عن كير كار')}
               target="_blank"

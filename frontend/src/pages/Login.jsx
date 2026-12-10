@@ -154,7 +154,7 @@ export default function Login() {
         launch={<StartEngineButton mode="submit" formId="onboarding-form" phase={phase} disabled={loading} caption="اضغط وافتح حسابك وانطلق" onDark />}
       >
         <h1 className="text-2xl font-bold">أهلاً {signup.name}، عرّفنا على مركزك</h1>
-        <p className="mb-6 mt-2 text-mint-ink">كل ما تكمّل معلومة يعلى دوران المحرك. وتجربتك {TRIAL_DAYS} يوم تبدأ لما تضغط START.</p>
+        <p className="mb-6 mt-2 text-mint-ink">كل ما تكمّل معلومة يعلى دوران المحرك. وتجربتك {TRIAL_DAYS} أيام تبدأ لما تضغط START.</p>
         <div className="mb-4"><ErrorNote>{error}</ErrorNote></div>
         <CenterOnboardingForm formId="onboarding-form" hideSubmit onSubmit={handleOnboarding} onProgress={setFormStep} loading={loading} />
       </AuthShell>
@@ -208,7 +208,7 @@ export default function Login() {
 
       <h1 className="text-2xl font-bold">{isRegister ? 'افتح حساب مركزك' : 'أهلاً بيك من جديد'}</h1>
       <p className="mb-5 mt-2 text-mint-ink">
-        {isRegister ? `${TRIAL_DAYS} يوم مجاناً بكل الميزات. بدون دفع وبدون بطاقة.` : 'اكتب إيميلك أو رقمك وكلمة المرور، وبعدها اضغط START.'}
+        {isRegister ? `${TRIAL_DAYS} أيام مجاناً بكل الميزات. بدون دفع وبدون بطاقة.` : 'اكتب إيميلك أو رقمك وكلمة المرور، وبعدها اضغط START.'}
       </p>
 
       {isRegister ? (
